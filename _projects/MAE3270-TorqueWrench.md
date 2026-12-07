@@ -2,6 +2,7 @@
 layout: project
 title: "MAE 3270 Torque Wrench"
 description: MAE 3270 Portfolio Entry
+image: /assets/images/torque-wrench/design-stress.png
 ---
 
 # Torque Wrench

@@ -2,6 +2,7 @@
 layout: project
 title: "MAE3230-Fluid-Mechanical Dissection"
 description: MAE 3230 Portfolio Entry
+image: /assets/images/fluids/cover.jpg
 ---
 
 # Fluid-Mechanical Dissection
